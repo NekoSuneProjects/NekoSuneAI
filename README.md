@@ -736,22 +736,15 @@ Pull requests and issue reports are welcome.
 
 If NekoSuneAI is useful to you, contributions, bug reports, pull requests and project support are appreciated.
 
-GitHub Sponsors: https://github.com/sponsors/NekoSuneProjects
-
-Selected donation addresses retained from the project:
-
-| Cryptocurrency | Donation Address |
-|---|---|
-| Ethereum / EVM | `0xAD41cD581FD06dB2589fd745BB179cA454a242ac` |
-| Bitcoin | `38qeqyTxgakcsb8swbo4g8EnovUSX4DDNp` |
-| Dogecoin | `DGVT15yeHJnSFsAy6zWx3m6grXsK7FV9kk` |
-| Hive / HBD | `chisdealhd` |
-| Steem / SBD | `chisdealhd` |
-| Blurt | `chisdealhd` |
-| ZBD / Bitcoin Lightning | `nekosunevr` |
-
-Always verify the cryptocurrency and network before sending funds.
-
+<p align="center">
+  <a href="https://nekosuneprojects.github.io/.github/">
+    <img
+      src="https://nekosuneprojects.github.io/.github/card.svg"
+      alt="Support NekoSuneProjects"
+      width="800"
+    />
+  </a>
+</p>
 ---
 
 ## 📄 License
